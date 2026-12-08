@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="216" viewBox="0 0 1000 216" role="img" aria-labelledby="title">
+  <title id="title">PenryRen · 佩璃的小屋 · 个人博客</title>
+  <defs>
+    <linearGradient id="sheet" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fffffa" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#ebeae1" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#aaa99e" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="ink" x2=".8" y2="1">
+      <stop stop-color="#66685e"/>
+      <stop offset=".45" stop-color="#30332e"/>
+      <stop offset="1" stop-color="#181c19"/>
+    </linearGradient>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="m0 4 4-4" stroke="#818276" stroke-width=".65"/>
+    </pattern>
+    <g id="plate">
+      <rect x="-75" y="-75" width="150" height="150" fill="url(#sheet)" stroke="#96988f"/>
+      <circle r="48" fill="none" stroke="#b1b2a6" stroke-width="1.5"/>
+      <circle r="42" fill="none" stroke="#989b8f" stroke-dasharray="1 4"/>
+      <path d="M-65-55v-10h10m110 130h10V55" fill="none" stroke="#686d63" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="1000" height="216" fill="#efece5"/>
+  <path d="M17 15h966M17 201h966" fill="none" stroke="#bdbdb2"/>
+  <path d="M17 15h43m906 186h17" stroke="#252824" stroke-width="2"/>
+
+  <!-- A registration line joins the lettering to the exploded plate study. -->
+  <path d="M502 15v186" stroke="#cecec4" stroke-width=".8"/>
+  <path d="M496 108h12m-6-6v12" stroke="#8c9084"/>
+  <g fill="#191d1a" font-family="'Helvetica Neue',Arial,sans-serif">
+    <text x="34" y="54" font-size="17" font-weight="700" letter-spacing="2.4">PERSONAL BLOG</text>
+    <text x="29" y="130" font-size="81" font-weight="800" letter-spacing="-5">PenryRen</text>
+    <text x="34" y="177" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="600">佩璃的小屋</text>
+    <text x="179" y="175" font-family="Menlo,Consolas,monospace" font-size="18">renpengyu.com</text>
+    <path d="m332 175 11-11m-10 0h10v10" stroke="currentColor" stroke-width="2" fill="none"/>
+  </g>
+  <path d="M162 156v24" stroke="#96998e"/>
+
+  <g fill="none" stroke="#c0c1b5" stroke-width=".8">
+    <path d="m553 160 166-94 206 77M629 197l192-109 104 38" stroke-dasharray="2 4"/>
+    <path d="M545 176h58l35-20M868 64l35-20h56"/>
+  </g>
+  <g transform="matrix(1.05 .32 -.68 .45 756 141)">
+    <use href="#plate"/>
+    <circle r="36" fill="url(#hatch)"/>
+  </g>
+  <g transform="matrix(1.05 .32 -.68 .45 756 113)">
+    <use href="#plate"/>
+    <circle r="42" fill="url(#ink)"/>
+    <circle r="26" fill="#d4d5c8" stroke="#eaeadc" stroke-width="1.5"/>
+  </g>
+  <g transform="matrix(1.05 .32 -.68 .45 756 82)">
+    <use href="#plate"/>
+    <path d="M-61 0H61M0-61V61" fill="none" stroke="#898e80" stroke-width=".8"/>
+    <circle r="29" fill="none" stroke="#71766a" stroke-width="2"/>
+    <circle r="6" fill="#b8d93c"/>
+  </g>
+  <path d="M756 28v53m0 9v64" stroke="#717668" stroke-dasharray="2 4"/>
+  <path d="M951 43h8v3h-8z" fill="#222720"/>
+</svg>
